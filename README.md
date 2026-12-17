@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Dados & Analytics: dbt, Snowflake, Power BI, Excel, Claude, PostgreSQL, Oracle, MySQL, MariaDB e GitHub" width="100%">
+</p>
+
 <h1 align="center">Marcus Vinícius Nunes Silva</h1>
 
 <p align="center">
