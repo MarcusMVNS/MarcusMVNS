@@ -18,9 +18,9 @@
 
 ## Sobre mim
 
-Sou Analista de Suporte Técnico II na CRV Industrial e bacharelando em Sistemas de Informação no IF Goiano – Campus Ceres (conclusão prevista para fev/2027).
+Sou Analista de Suporte Técnico II na **CRV Industrial – Unidade Carmo do Rio Verde** e bacharelando em Sistemas de Informação no IF Goiano – Campus Ceres (conclusão prevista para fev/2027).
 
-No dia a dia, dou suporte aos sistemas da empresa e faço a gestão de chamados nos níveis N1 a N4. Também desenvolvo fluxos de ETL, atuo em regime de plantão na detecção de problemas e mantenho bancos de dados Oracle, PostgreSQL, MariaDB e MySQL. Antes, na Controladoria, padronizei cerca de 50% da base de cadastros de produtos (56 mil cadastros) com a metodologia PDM.
+Atuo de forma corporativa em **quatro unidades**: CRV Industrial (Carmo do Rio Verde e Capinópolis) e Rubiataba Industrial (Rubiataba e Uruaçu). No dia a dia, dou suporte aos sistemas e faço a gestão de chamados nos níveis N1 a N4, além de criar os cadastros de usuários nos sistemas para todos os colaboradores. Também desenvolvo fluxos de ETL, atuo em regime de plantão na detecção de problemas e mantenho bancos de dados Oracle, PostgreSQL, MariaDB e MySQL. Antes, na Controladoria, padronizei cerca de 50% da base de cadastros de produtos (56 mil cadastros) com a metodologia PDM.
 
 Hoje meu foco é **análise de dados, analytics engineering e IA aplicada a dados**.
 
